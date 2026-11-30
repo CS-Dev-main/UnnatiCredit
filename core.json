@@ -1,6 +1,6 @@
 {
   "apiPath": "https://api.unnaticredit.net",
   "h5Path": "https://h5.unnaticredit.net",
-  "globalApi": "https://test-af.unnaticredit.net",
+  "globalApi": "https://ph-test-toolkit.just-op.com",
   "version": 1
 }
